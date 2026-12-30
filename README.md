@@ -53,6 +53,6 @@ Scrawl está desarrollada con asistencia de IA. Yo defino el producto, los requi
 
 El código es privado. Este repositorio es solo una presentación del proyecto.
 
-¿Te interesa o querés probarla cuando esté disponible? Escribime por [LinkedIn](https://www.linkedin.com/in/emanuel-lincic-06805a276).
+¿Te interesa o querés probarla cuando esté disponible? Escribime por [LinkedIn](https://www.linkedin.com/in/emanuel-lincic/).
 
 © 2026 Emanuel Lincic. Todos los derechos reservados.
